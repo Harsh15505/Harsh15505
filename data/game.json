@@ -5,10 +5,12 @@
   "name": "GROUDON",
   "level": 36,
   "capture_rate": 3,
-  "throws": {}
+  "throws": {
+   "Harsh15505": "fled"
+  }
  },
  "dex": {},
- "throws": 2,
+ "throws": 3,
  "trainers": [
   "Harsh15505",
   "ayaan-goel"
