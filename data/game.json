@@ -1,13 +1,11 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "today": {
-  "id": 383,
-  "name": "GROUDON",
-  "level": 36,
-  "capture_rate": 3,
-  "throws": {
-   "Harsh15505": "fled"
-  }
+  "id": 50,
+  "name": "DIGLETT",
+  "level": 30,
+  "capture_rate": 255,
+  "throws": {}
  },
  "dex": {},
  "throws": 3,
