@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "today": {
-  "id": 78,
-  "name": "RAPIDASH",
-  "level": 7,
-  "capture_rate": 60,
+  "id": 625,
+  "name": "BISHARP",
+  "level": 16,
+  "capture_rate": 45,
   "throws": {}
  },
  "dex": {},
