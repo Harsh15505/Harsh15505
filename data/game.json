@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "today": {
-  "id": 97,
-  "name": "HYPNO",
-  "level": 45,
-  "capture_rate": 75,
+  "id": 3,
+  "name": "VENUSAUR",
+  "level": 28,
+  "capture_rate": 45,
   "throws": {}
  },
  "dex": {},
