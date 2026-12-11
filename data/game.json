@@ -1,9 +1,9 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "today": {
-  "id": 3,
-  "name": "VENUSAUR",
-  "level": 28,
+  "id": 282,
+  "name": "GARDEVOIR",
+  "level": 20,
   "capture_rate": 45,
   "throws": {}
  },
