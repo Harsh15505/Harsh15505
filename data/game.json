@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "today": {
-  "id": 576,
-  "name": "GOTHITELLE",
-  "level": 15,
-  "capture_rate": 50,
+  "id": 348,
+  "name": "ARMALDO",
+  "level": 13,
+  "capture_rate": 45,
   "throws": {}
  },
  "dex": {},
