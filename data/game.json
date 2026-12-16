@@ -1,10 +1,10 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "today": {
-  "id": 183,
-  "name": "MARILL",
-  "level": 42,
-  "capture_rate": 190,
+  "id": 44,
+  "name": "GLOOM",
+  "level": 12,
+  "capture_rate": 120,
   "throws": {}
  },
  "dex": {},
