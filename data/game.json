@@ -1,10 +1,10 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "today": {
-  "id": 165,
-  "name": "LEDYBA",
-  "level": 6,
-  "capture_rate": 255,
+  "id": 9,
+  "name": "BLASTOISE",
+  "level": 7,
+  "capture_rate": 45,
   "throws": {}
  },
  "dex": {},
