@@ -1,10 +1,10 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "today": {
-  "id": 549,
-  "name": "LILLIGANT",
-  "level": 16,
-  "capture_rate": 75,
+  "id": 505,
+  "name": "WATCHOG",
+  "level": 26,
+  "capture_rate": 255,
   "throws": {}
  },
  "dex": {},
