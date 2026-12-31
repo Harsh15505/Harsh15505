@@ -1,10 +1,10 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "today": {
-  "id": 626,
-  "name": "BOUFFALANT",
-  "level": 45,
-  "capture_rate": 45,
+  "id": 13,
+  "name": "WEEDLE",
+  "level": 26,
+  "capture_rate": 255,
   "throws": {}
  },
  "dex": {},
